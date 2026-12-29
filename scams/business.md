@@ -1,4 +1,4 @@
-# At work and in business
+# Business email, invoice and other work scams
 
 One wrong payment can cost a company more than a break-in.
 

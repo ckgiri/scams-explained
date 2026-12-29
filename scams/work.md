@@ -1,4 +1,4 @@
-# Jobs and earning money
+# Job scams and fake ways to earn money
 
 A real employer pays you. You do not pay them.
 

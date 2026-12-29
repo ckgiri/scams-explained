@@ -1,4 +1,4 @@
-# Home, travel and daily life
+# Rental, travel and charity scams
 
 Homes, holidays and people at the door.
 

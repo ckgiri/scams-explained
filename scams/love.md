@@ -1,4 +1,4 @@
-# Love and friendship
+# Romance scams and online blackmail
 
 These scams take weeks or months. They work on kind and careful people too.
 

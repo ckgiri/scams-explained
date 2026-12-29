@@ -1,4 +1,4 @@
-# Messages and calls
+# Text message, phone call and QR code scams
 
 Most scams start here: a text, an email or a call you did not expect.
 

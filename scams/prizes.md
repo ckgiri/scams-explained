@@ -1,4 +1,4 @@
-# Prizes, health and family
+# Lottery, gift card and health scams
 
 They use hope, worry and the people you love.
 

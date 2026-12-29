@@ -1,6 +1,6 @@
 <p align="center"><img src="assets/banner.svg" alt="Scams Explained: 100 scams in simple words" width="100%"></p>
 
-<h1 align="center">Is this a scam?</h1>
+<h1 align="center">Is this a scam? 100 common scams explained</h1>
 
 <p align="center">Find out in one minute. If you already paid, there are things you can still do.</p>
 
@@ -194,6 +194,11 @@ People aged 60 and over lost $7.7 billion of the total. The numbers are from the
 - [No More Ransom](https://www.nomoreransom.org/), free tools for locked files
 
 This page gives general information. It cannot replace your bank, the police or a lawyer.
+
+## More free guides
+
+- [Cancel any subscription](https://github.com/ckgiri/cancel-any-subscription): steps for 103 services
+- [Turn off AI training](https://github.com/ckgiri/turn-off-ai-training): stop apps from training AI on your data
 
 ## Help this list grow
 

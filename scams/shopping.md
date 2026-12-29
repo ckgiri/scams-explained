@@ -1,4 +1,4 @@
-# Shopping and selling
+# Online shopping and selling scams
 
 You pay and nothing comes, or you sell and never get the money.
 

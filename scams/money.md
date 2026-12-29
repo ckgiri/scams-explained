@@ -1,4 +1,4 @@
-# Investments and money
+# Crypto, investment and loan scams
 
 This group costs people the most. In the US, reported investment losses reached $8.6 billion in 2025.
 

@@ -1,4 +1,4 @@
-# Computer, phone and accounts
+# Tech support, fake app and account scams
 
 They want to get into your device or your accounts.
 
