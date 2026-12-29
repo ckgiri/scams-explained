@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 300" role="img" aria-label="Scams Explained">
+<rect width="1200" height="300" rx="16" fill="#12263a"/>
+<text x="64" y="140" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="68" font-weight="700" fill="#ffffff">Scams Explained</text>
+<text x="66" y="194" font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="28" fill="#c5d3e0">100 scams in simple words</text>
+<g font-family="Segoe UI, Helvetica, Arial, sans-serif" font-size="22">
+<rect x="730" y="44" width="400" height="58" rx="16" fill="#ffffff"/><text x="752" y="81" fill="#12263a">Hi Mum, this is my new number</text>
+<rect x="730" y="116" width="330" height="58" rx="16" fill="#ffffff"/><text x="752" y="153" fill="#12263a">Can you pay a bill for me?</text>
+<rect x="800" y="200" width="330" height="58" rx="16" fill="#ffc145"/><text x="822" y="237" font-weight="600" fill="#12263a">I'll call your old number.</text>
+</g></svg>
